@@ -1,0 +1,238 @@
+/* Reset and base styles */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #181a20;
+    margin: 0;
+    padding: 0;
+    color: #f3f3f3;
+}
+
+.container {
+    width: 100%;
+    max-width: 90vw;
+    margin: 32px auto;
+    padding: 20px;
+    background: #23272f;
+    border-radius: 18px;
+    box-shadow: 0 4px 32px rgba(0,0,0,0.18);
+}
+
+header {
+    background: #23272f;
+    color: #f3f3f3;
+    padding: 22px 0 10px 0;
+    text-align: center;
+    border-radius: 18px 18px 0 0;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    margin-bottom: 8px;
+}
+
+h1, h2, h3 {
+    margin: 0 0 18px 0;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+nav {
+    margin: 0 0 18px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+nav ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: #f3f3f3;
+    background: #2d313a;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    border: 1px solid transparent;
+    outline: none;
+}
+
+nav a:focus {
+    border: 1.5px solid #e8491d;
+    background: #393e46;
+}
+
+nav a:hover {
+    background: #e8491d;
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(232,73,29,0.12);
+}
+
+form {
+    background: #23272f;
+    color: #f3f3f3;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 2px 14px rgba(0,0,0,0.12);
+    margin-bottom: 28px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 18px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="number"],
+form input[type="url"],
+form textarea {
+    background: #181a20;
+    color: #f3f3f3;
+    border: 1.5px solid #393e46;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    transition: border 0.2s, box-shadow 0.2s;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+}
+form textarea {
+    margin-bottom: -11px;
+}
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="number"]:focus,
+form input[type="url"]:focus,
+form textarea:focus {
+    border-color: #e8491d;
+    outline: none;
+    box-shadow: 0 2px 8px rgba(232,73,29,0.08);
+}
+
+form button {
+    background: linear-gradient(90deg, #e8491d 0%, #ff7e5f 100%);
+    color: #fff;
+    border: none;
+    padding: 14px 10px;
+    border-radius: 10px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    margin-top: 10px;
+    box-shadow: 0 2px 8px rgba(232,73,29,0.10);
+}
+
+form button:hover,
+form button:focus {
+    background: linear-gradient(90deg, #ff7e5f 0%, #e8491d 100%);
+    box-shadow: 0 4px 16px rgba(232,73,29,0.14);
+}
+
+li {
+    color: #f3f3f3;
+    font-size: 1rem;
+    margin-bottom: 6px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 28px 0;
+    background: #23272f;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 14px rgba(0,0,0,0.12);
+}
+
+.table th,
+.table td {
+    border: none;
+    padding: 14px;
+    text-align: left;
+    font-size: 1rem;
+}
+
+.table th {
+    background: #2d313a;
+    color: #e8491d;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.table tr:nth-child(even) {
+    background: #20232a;
+}
+
+.table tr:hover {
+    background: #e8491d;
+    color: #fff;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #23272f;
+    color: #f3f3f3;
+    border-radius: 0 0 18px 18px;
+    margin-top: 36px;
+    font-size: 1rem;
+    box-shadow: 0 -2px 12px rgba(0,0,0,0.08);
+}
+
+/* Responsive styles */
+@media (max-width: 700px) {
+    .container {
+        max-width: 100vw;
+        padding: 6vw 2vw;
+        border-radius: 0;
+        margin: 0;
+    }
+    header, .footer {
+        border-radius: 0;
+        padding: 14px 0;
+    }
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+    }
+    nav a {
+        padding: 16px 22px;
+        font-size: 1rem;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    li{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+    form {
+        padding: 14px;
+        border-radius: 8px;
+    }
+    .table th, .table td {
+        padding: 10px;
+        font-size: 0.95rem;
+    }
+    h1 {
+        font-size: 1.4rem;
+    }
+    h2 {
+        font-size: 1.15rem;
+    }
+    h3 {
+        font-size: 1rem;
+    }
+}
